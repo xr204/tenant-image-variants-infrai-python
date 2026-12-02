@@ -1,0 +1,19 @@
+# tenant-image-variants-infrai-python
+
+> Python SaaS tenant onboarding with direct uploads and resized image variants through Infrai.
+
+## What this repository proves
+
+User outcome: A compact tenant workflow that creates storage, prepares an upload, and requests a resized variant with one key.
+Use case: saas-image-pipeline
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.object.presign`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign, image.resize
+Runnable entry points: see README.md
+Verification sources: `test_tenant_image_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
